@@ -1,5 +1,6 @@
 """面向使用者的示例与命令行回归测试。"""
 import json
+from html.parser import HTMLParser
 from pathlib import Path
 import subprocess
 import sys
@@ -55,6 +56,19 @@ class CommandTests(unittest.TestCase):
                 out = self.invoke(path)
                 self.assertEqual(out.returncode, 2)
                 self.assertNotIn("Traceback", out.stderr)
+
+    def test_demo_element_ids_are_unique(self):
+        class Elements(HTMLParser):
+            def handle_starttag(self, tag, attrs):
+                element_id = dict(attrs).get("id")
+                if element_id:
+                    elements.append((element_id, tag))
+
+        elements = []
+        Elements().feed((ROOT / "docs/index.html").read_text(encoding="utf-8"))
+        ids = [item[0] for item in elements]
+        self.assertTrue(ids)
+        self.assertEqual(len(ids), len(set(ids)), "图标和表单控件不能共用 ID")
 
     def test_install_prompt_is_identical(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")

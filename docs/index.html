@@ -162,7 +162,7 @@ https://github.com/1111ww2/codex-chat-organizer/tree/main/skills/codex-chat-orga
         <h1 id="headline">一句话，收拾你的<br><span>Codex 侧栏。</span></h1>
         <p class="intro" id="intro">「纸飞」和 PaperJet 其实是同一个项目。试着整理模拟侧栏，看看跨项目的对话会被放到哪里。</p>
         <label class="setting">
-          <input type="checkbox" checked id="pin">
+          <input type="checkbox" checked id="pinToday">
           <span class="switch" aria-hidden="true"></span>
           <span id="setting">置顶今天我主动发过消息的对话</span>
         </label>
@@ -211,7 +211,7 @@ https://github.com/1111ww2/codex-chat-organizer/tree/main/skills/codex-chat-orga
       const groups = {pinned:[], plane:[], island:[], review:[], recent:[]};
       for (const chat of chats) {
         const home = chat[1] === 'review' ? pick : chat[1];
-        const location = !organized ? 'recent' : $('pin').checked && chat[2] === 'user' ? 'pinned' : home;
+        const location = !organized ? 'recent' : $('pinToday').checked && chat[2] === 'user' ? 'pinned' : home;
         groups[location].push(chat);
       }
       return groups;
@@ -280,8 +280,8 @@ https://github.com/1111ww2/codex-chat-organizer/tree/main/skills/codex-chat-orga
       }
       $('live').textContent = [text.state,text.count,...Object.keys(groups).filter(k=>groups[k].length).map(k=>labels[k]+' '+groups[k].length),text.hint].join(' · ');
     }
-    $('reset').onclick = () => {organized = false; pick = 'review'; $('pin').checked = true; render()};
-    $('pin').onchange = () => {organized = true; render()};
+    $('reset').onclick = () => {organized = false; pick = 'review'; $('pinToday').checked = true; render()};
+    $('pinToday').onchange = () => {organized = true; render()};
     $('run').onclick = () => {
       organized = !organized;
       render();
