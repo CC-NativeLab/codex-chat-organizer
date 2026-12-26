@@ -1,0 +1,23 @@
+name: 对话收纳师回归测试
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: 验证预演和对账
+        run: python -B -m unittest discover -s tests -v
+      - name: 运行中文示例
+        run: python -B skills/codex-chat-organizer/scripts/plan.py examples/sidebar.json
