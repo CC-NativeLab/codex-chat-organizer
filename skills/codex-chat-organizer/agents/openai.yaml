@@ -1,4 +1,4 @@
 interface:
   display_name: "对话收纳师"
-  short_description: "按项目归拢散落的 Codex 对话，找回误放的聊天，置顶今天主动聊过的任务"
+  short_description: "整理 Codex 侧栏、找回放错的对话，可选每天、每周或每两周提醒一次"
   default_prompt: "用 $codex-chat-organizer 预览我的 Codex 侧栏，按项目整理对话，把拿不准的单独列出来，先不要移动。"
