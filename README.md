@@ -1,80 +1,86 @@
-# 对话收纳师｜一句话，收拾你的 Codex 侧栏
+![Codex 对话收纳师，侧栏太乱？放着我扫！Cici 挥着扫帚把散落的对话扫进项目文件夹](/../readme-media/cover.webp)
 
-**上周那版方案，藏在「改一下」「再试试」还是「最终版 3」里？**
+# Codex 对话收纳师 · 一句话，把聊天放回对应的项目
 
-让 Codex 按项目找回散落的对话，把今天你亲自聊过的任务放到最上面。
+昨天叫「纸飞机」，今天叫「纸飞」，写代码时又叫它 PaperJet。一个项目起了三个名，找段对话得搜三遍。
 
-**[🟢 点这里试用，免登录](https://cc-nativelab.github.io/codex-chat-organizer/)**　·　[下载技能包](https://cc-nativelab.github.io/codex-chat-organizer/codex-chat-organizer.zip)　·　[查看它会做什么](skills/codex-chat-organizer/SKILL.md)
+告诉收纳师这几个名字指的是同一个项目，它就能帮你把散落的对话放到一起。每条聊天都能单独打开，拿不准的先留在原位。
 
-### 复制下面两行，一起发给 Codex 就能开始
+**[↓ 下载 codex-chat-organizer.zip · 19.7 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
 
-```text
-用 $skill-installer 安装下面的「对话收纳师」。装好后先预览我的 Codex 侧栏，别移动对话。
-https://github.com/CC-NativeLab/codex-chat-organizer/tree/main/skills/codex-chat-organizer
+## 把 ZIP 拖进 Codex，发这一句就能装
+
+![安装示意，先把下载的 ZIP 拖进 Codex 桌面端，发下面的安装口令，再选多久提醒一次](/../readme-media/start.webp)
+
+```plaintext
+请读压缩包里的 SKILL.md，帮我安装对话收纳师。装好后问我多久提醒一次。
 ```
 
-看完预览，直接回 **「按这个方案整理，拿不准的先别动。」** 日常使用不需要开终端、填配置或申请额外的 API Key。
+选 **每天、每周、每两周** 或 **先不开**。安装时不会挪动聊天。以后想手动整理，直接说「用对话收纳师先预览一下我的侧栏」。
 
-[![三个标题里的 PaperJet、纸飞和纸飞机被识别为同一个项目，三条对话都保留。点击试用。](docs/overview.png)](https://cc-nativelab.github.io/codex-chat-organizer/)
+## 把同一个项目的对话放在一起
 
-## 你怎么说，它怎么收拾
+![一个项目，仨名字？收纳师把叫法不同的对话放进同一个黄色文件夹](/../readme-media/sort.webp)
 
-| 你遇到的麻烦 | 直接对 Codex 说 |
-| --- | --- |
-| 项目改过三次名，聊天散得到处都是 | 纸飞、纸飞机、PaperJet 是同一个产品，都放到「纸飞机」里。 |
-| 实习文件夹混进了自己的副业 | 找出「实习」里其实在做个人作品的对话。先给我看判断依据。 |
-| 今天聊过的任务被后台更新挤走了 | 置顶今天我主动发过消息的对话。原来的置顶别动。 |
-| 同一组里有一条对话总比别的靠左 | 帮我看看它是不是放在文件夹外面了，能放同一层就放一起。 |
-| 整理后留下空文件夹 | 检查哪些入口真的空了。能安全移除的再移除，别删文件和聊天。 |
+试着把项目的别名和你想保留的位置一起说清楚。
 
-**已有自己的分类习惯？** 加一句「保留我起的名字和顺序」。遇到「纸飞机 × 像素岛」这样的联动任务，它会把两边都列出来，让你决定。
+> 「纸飞」和 PaperJet 都是「纸飞机」，PixelBay 是「像素岛」。今天我主动发过消息的项目对话帮我置顶。先让我看看你会怎么分。
 
-## 先玩 8 条虚构对话
+「纸飞机 × 像素岛」同时提到两个项目，先留给你定。「周末去哪儿骑车」继续当闲聊。看完可以说「按预览整理，那条联动先别动」。
 
-打开[中文演示](https://cc-nativelab.github.io/codex-chat-organizer/)，点「整理这 8 条对话」，试着关掉置顶或给联动任务选一个归属。也可以下载[单文件演示](https://github.com/CC-NativeLab/codex-chat-organizer/raw/refs/heads/main/docs/index.html)，离线打开。
+![用仓库里的虚构样例实测，8 条中建议移动 6 条，新增置顶 2 条，1 条待确认](/../readme-media/plan.webp)
 
-| 演示结果 | 为什么 |
-| --- | --- |
-| 6 条归到 2 个项目 | 5 种中文名、英文名和简称，按项目归类 |
-| 其中 2 条同时置顶 | 核对本人发言时间，排除只有助手更新的对话 |
-| 1 条待确认 | 标题同时命中两个项目 |
-| 1 条留在最近对话 | 周末骑车和产品无关 |
+*上图节选自本地脚本对 [8 条虚构对话](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/examples/sidebar.json) 的只读预演。置顶需要你明确提出，且能确认是你当天发过消息。*
 
-这些数字来自[内置样例](examples/sidebar.json)。网页只演示交互，不读取你的账号。
+## 选个时间，让它定期来问你
 
-## 第一次用，记住这三点
+![到点敲门，点头才扫。收纳师抱着金色闹钟来问要不要整理侧栏](/../readme-media/return.webp)
 
-- **找不到技能？** 新开对话，输入 `$codex-chat-organizer`。仍未出现时重启 Codex。参见 [Codex 技能安装说明](https://developers.openai.com/codex/skills/)。
-- **打不开 GitHub？** 如果已经拿到 `codex-chat-organizer.zip`，把压缩包放到电脑上，告诉 Codex 文件位置，再说「请从这个本地压缩包安装对话收纳师，装好先预览」。无需自己找安装目录。
-- **只出了方案？** 实际移动、置顶和核对依赖当前 Codex 客户端开放的工具。缺少权限时只展示建议。ChatGPT 对话和本地项目可能无法直接互移。看起来空的项目也可能有隐藏对话或本地代码。
+比如说「每周五下午六点问我一次」。到点后，在收到提醒的那条 Codex 对话里回复就行。
 
-## 它怎么判断
+- **整理吧**　这次只把归属明确的散落对话放进已有项目，保留原来的置顶和顺序。
+- **先预览**　先看看哪些对话会搬家。
+- **这次跳过**　下次照常问。没回复也不会动侧栏。
 
-先按来源、主机和 ID 盘点，再用别名和必要的少量上下文判断归属。把「在哪个项目工作」和「显示在侧栏哪里」分开记录。移动后重新读取，核对是否还有漏项、位置变化或丢失的置顶。
+![安装脚本的实际输出和每周五下午六点的提醒预览，没有创建真实日程](/../readme-media/schedule.webp)
 
-技能不删除或拼接聊天，不清理磁盘目录，也不修改应用内部数据库。实际整理时，Codex 会在当前会话权限内处理必要信息。本仓库的网页只用虚构数据，Python 工具只读本地清单，没有上传功能。
+*图中是脚本生成的提醒预览。实际提醒需要 Codex 桌面端支持本地自动化，并由 Codex 确认设置成功。*
+
+**[↓ 下载 codex-chat-organizer.zip · 19.7 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
 
 <details>
-<summary><b>想看实现或复现演示？展开开发者说明</b></summary>
+<summary>我只有普通 ChatGPT，能用吗？</summary>
 
-在仓库根目录使用 Python 3.9+ 和系统时区数据。日常用技能可以跳过这一步。
-
-```sh
-python3 skills/codex-chat-organizer/scripts/plan.py examples/sidebar.json
-python3 -m unittest discover -s tests -v
-```
-
-在第一条命令末尾加 `--json` 可以看到每条的原位置、建议位置、理由及待确认项。使用 `--after` 输入实际重读的清单进行对账。返回码 0 表示成功，1 表示位置差异，2 表示输入无效。
-
-- [技能指令](skills/codex-chat-organizer/SKILL.md) 决定何时预览、操作、停止与回读。
-- [桌面操作表](skills/codex-chat-organizer/references/desktop.md) 处理主机、分类、置顶和项目之间的限制。
-- [清单格式与对账](skills/codex-chat-organizer/references/planner.md) 说明如何在本地复现判断。脚本本身不写入侧栏。
-- [回归测试](tests/test_plan.py) 覆盖跨天、同名、跨来源、误归类和重复运行。
+可以把 ZIP 发给 ChatGPT，先选提醒偏好，让它写好转交给 Codex 的一句话。安装到本机和实际整理需要有相应权限的 Codex 桌面端。没有侧栏工具时只能给整理建议，没有本地自动化时仍可手动整理。电脑休眠、应用退出或关闭通知可能影响提醒。
 
 </details>
 
-## 有哪种乱法还没见过？
+<details>
+<summary>怎么改时间或停掉提醒？</summary>
 
-欢迎[提一个 Issue](https://github.com/CC-NativeLab/codex-chat-organizer/issues/new)，用虚构标题描述「现在放在哪、你希望放在哪」。请别贴真实聊天记录、内部项目名或账号信息。
+直接说「改成每两周周三上午九点半」或「暂停对话收纳师的提醒」。需要时再说「恢复提醒」。已有日程不会因为重装时选了「先不开」而被取消。
 
-[MIT 开源协议](LICENSE) · 独立社区项目
+</details>
+
+<details>
+<summary>会删除聊天、移动电脑文件或把记录传到 GitHub 吗？</summary>
+
+收纳师处理 Codex 侧栏里的归属和位置，保留每条对话和磁盘上的项目文件。到点只发问，收到本次整理或预览请求才查看侧栏。安装和预演脚本在本机运行，无需把聊天记录提交到这个仓库。实际使用 Codex 时仍适用你的账号和工作区数据设置。
+
+</details>
+
+<details>
+<summary>无法上传 ZIP，怎么直接从源码安装？</summary>
+
+也可以把下面两行一起发给 Codex。装好后同样可以选提醒频率。
+
+```text
+用 $skill-installer 安装下面的「对话收纳师」。装好后读它的 SKILL.md，问我多久提醒一次，先别查看侧栏。
+https://github.com/CC-NativeLab/codex-chat-organizer/tree/main/skills/codex-chat-organizer
+```
+
+如需更新，告诉 Codex「帮我升级对话收纳师，保留我改过的内容」。脚本安装需要 Python 3.9 及以上，识别到自定义版本时会先停下。
+
+</details>
+
+创作者 Cici · [CC Native Lab](https://github.com/CC-NativeLab)
