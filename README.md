@@ -4,18 +4,18 @@
 
 让 Codex 按项目找回散落的对话，把今天你亲自聊过的任务放到最上面。
 
-**[🟢 点这里试用，免登录](https://1111ww2.github.io/codex-chat-organizer/)**　·　[下载技能包](https://github.com/1111ww2/codex-chat-organizer/releases/latest/download/codex-chat-organizer.zip)　·　[查看它会做什么](skills/codex-chat-organizer/SKILL.md)
+**[🟢 点这里试用，免登录](https://cc-nativelab.github.io/codex-chat-organizer/)**　·　[下载技能包](https://cc-nativelab.github.io/codex-chat-organizer/codex-chat-organizer.zip)　·　[查看它会做什么](skills/codex-chat-organizer/SKILL.md)
 
 ### 复制下面两行，一起发给 Codex 就能开始
 
 ```text
 用 $skill-installer 安装下面的「对话收纳师」。装好后先预览我的 Codex 侧栏，别移动对话。
-https://github.com/1111ww2/codex-chat-organizer/tree/main/skills/codex-chat-organizer
+https://github.com/CC-NativeLab/codex-chat-organizer/tree/main/skills/codex-chat-organizer
 ```
 
 看完预览，直接回 **「按这个方案整理，拿不准的先别动。」** 日常使用不需要开终端、填配置或申请额外的 API Key。
 
-[![三个标题里的 PaperJet、纸飞和纸飞机被识别为同一个项目，三条对话都保留。点击试用。](docs/overview.png)](https://1111ww2.github.io/codex-chat-organizer/)
+[![三个标题里的 PaperJet、纸飞和纸飞机被识别为同一个项目，三条对话都保留。点击试用。](docs/overview.png)](https://cc-nativelab.github.io/codex-chat-organizer/)
 
 ## 你怎么说，它怎么收拾
 
@@ -31,7 +31,7 @@ https://github.com/1111ww2/codex-chat-organizer/tree/main/skills/codex-chat-orga
 
 ## 先玩 8 条虚构对话
 
-打开[中文演示](https://1111ww2.github.io/codex-chat-organizer/)，点「整理这 8 条对话」，试着关掉置顶或给联动任务选一个归属。也可以下载[单文件演示](https://github.com/1111ww2/codex-chat-organizer/releases/latest/download/demo.html)，离线打开。
+打开[中文演示](https://cc-nativelab.github.io/codex-chat-organizer/)，点「整理这 8 条对话」，试着关掉置顶或给联动任务选一个归属。也可以下载[单文件演示](https://github.com/CC-NativeLab/codex-chat-organizer/raw/refs/heads/main/docs/index.html)，离线打开。
 
 | 演示结果 | 为什么 |
 | --- | --- |
@@ -75,6 +75,6 @@ python3 -m unittest discover -s tests -v
 
 ## 有哪种乱法还没见过？
 
-欢迎[提一个 Issue](https://github.com/1111ww2/codex-chat-organizer/issues/new)，用虚构标题描述「现在放在哪、你希望放在哪」。请别贴真实聊天记录、内部项目名或账号信息。
+欢迎[提一个 Issue](https://github.com/CC-NativeLab/codex-chat-organizer/issues/new)，用虚构标题描述「现在放在哪、你希望放在哪」。请别贴真实聊天记录、内部项目名或账号信息。
 
 [MIT 开源协议](LICENSE) · 独立社区项目
