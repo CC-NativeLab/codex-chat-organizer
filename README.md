@@ -10,7 +10,11 @@
 
 ![发链接或 ZIP，Codex 自动安装，再选提醒频率。](/../readme-media/start.webp)
 
-**把[项目链接](https://github.com/CC-NativeLab/codex-chat-organizer)或 ZIP 发给 Codex 桌面端，它会自动安装 Skill。** 也可以加一句「每周五提醒我」。
+**把 ZIP 或下方的项目链接发给 Codex 桌面端，它会自动安装 Skill。** 也可以加一句「每周五提醒我」。
+
+```text
+https://github.com/CC-NativeLab/codex-chat-organizer
+```
 
 ## 按项目归类，重要的对话放在最上面
 
@@ -45,12 +49,6 @@
 - **整理后**，看报告就知道搬了哪些对话。同意在本机保存最近一次的位置记录后，可说「撤销上次整理」。手动挪过、受保护或无法核实的对话会跳过。
 
 **[↓ 下载 codex-chat-organizer.zip · 64.7 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
-
-也可以把项目链接发给 Codex。
-
-```text
-https://github.com/CC-NativeLab/codex-chat-organizer
-```
 
 收纳师不合并或删除聊天，不移动电脑文件。经你同意保存的本机记录不含聊天正文，可随时清除。
 
