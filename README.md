@@ -4,13 +4,17 @@
 
 **你的聊天，它来收。你的习惯，它会记。**
 
-让 Codex **按项目整理聊天**，凭一句话找回上次的进度。还可以约好时间，定期问你要不要再整理。
+这是一款 **Codex 智能体技能（Skill）**。装一次，以后就能让 Codex 按项目整理聊天、找回上次进度，还能约好时间提醒你。
 
-**[↓ 下载 codex-chat-organizer.zip · 64.1 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
+**[↓ 下载 codex-chat-organizer.zip · 64.7 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
 
-![不用解压，把 ZIP 发给 Codex，回复「开始」，选择提醒频率或先不开。](/../readme-media/start.webp)
+![发送项目链接或 ZIP，助手自动安装个人技能。提醒频率由你选，也可以先不开。](/../readme-media/start.webp)
 
-把 ZIP 拖进 **Codex 桌面端**，回「开始」。首次安装会尝试置顶这条对话，方便下次接着聊。也可以说「只安装，不置顶」或「帮我升级」。
+**把[项目链接](https://github.com/CC-NativeLab/codex-chat-organizer)或 ZIP 发给电脑上的 ChatGPT 或 Codex 就行。** 不用另外发口令、点安装按钮，也可以顺手写上你的偏好。
+
+识别到链接后，能操作本机的助手会自动下载本仓库 `main` 里的 `codex-chat-organizer.zip`，检查后按包内 `SKILL.md` 装成个人技能。已有 ZIP 就直接用。遇到权限或需要你做选择时，助手会主动问。云端对话无法写入电脑时，请把原消息发给本机 Codex。
+
+首次安装会尝试置顶这条对话，想跳过就附一句「不置顶」。以后开新对话，说「用 `$codex-chat-organizer` 预览侧栏」就行，不用再发 ZIP。暂时找不到技能时，重开 Codex 再试。
 
 ## 按项目归类，重要的对话放在最上面
 
@@ -44,9 +48,9 @@
 - **整理前**，回「整理吧」才开始。也可以先预览或跳过。不回复就不查看侧栏。
 - **整理后**，看报告就知道搬了哪些对话。同意在本机保存最近一次的位置记录后，可说「撤销上次整理」。手动挪过、受保护或无法核实的对话会跳过。
 
-**[↓ 下载 codex-chat-organizer.zip · 64.1 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
+**[↓ 下载 codex-chat-organizer.zip · 64.7 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
 
-也可以把项目链接发给 Codex。
+复制项目链接，发给 ChatGPT 或 Codex。
 
 ```text
 https://github.com/CC-NativeLab/codex-chat-organizer
