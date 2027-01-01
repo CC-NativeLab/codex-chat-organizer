@@ -6,7 +6,7 @@
 
 让 Codex **按项目整理聊天**，凭一句话找回上次的进度。还可以约好时间，定期问你要不要再整理。
 
-**[↓ 下载 codex-chat-organizer.zip · 64.7 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
+**[↓ 下载 codex-chat-organizer.zip · 119.5 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
 
 ![发链接或 ZIP，Codex 自动安装，再选提醒频率。](/../readme-media/start.webp)
 
@@ -48,7 +48,34 @@ https://github.com/CC-NativeLab/codex-chat-organizer
 - **整理前**，回「整理吧」才开始。也可以先预览或跳过。不回复就不查看侧栏。
 - **整理后**，看报告就知道搬了哪些对话。同意在本机保存最近一次的位置记录后，可说「撤销上次整理」。手动挪过、受保护或无法核实的对话会跳过。
 
-**[↓ 下载 codex-chat-organizer.zip · 64.7 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
+---
+
+### 离线评测｜补查原话有多大帮助？
+
+取 3 个项目的 18 条真实对话，脱敏、隐藏原位置，再用 4 种方案判断归属。两种混合方案共用首轮模型判断。**允许补查后，与原位置一致的从 8 条增至 12 条。**
+
+| 归类方案 | 原项目 | 其他项目 | 暂不归类 |
+| --- | ---: | ---: | ---: |
+| 标题与别名规则 | 8 | 0 | 10 |
+| 模型看标题和项目资料 | 13 | 0 | 5 |
+| 混合检索与模型复核，仅看标题 | 8 | 0 | 10 |
+| **混合检索与模型复核，按需补查** | **12** | **0** | **6** |
+
+**这 12 条中，6 条命中规则，2 条通过首轮复核，4 条靠补查找到依据。** 单独用模型多匹配了 1 条。这批样本参与过调试，原位置仅供参考，结果不能代表线上准确率。
+
+**工程验证**　82 项自动化测试通过。在 5,000 条模拟记录中，增量筛选只把 40 条新增交给后续判断。移动、置顶中断和撤销均用模拟侧栏验证。
+
+**混合检索与语义重排**　程序用项目名、关键词和可用的本机句向量筛出最多 3 个候选。Codex 判断你在做什么，程序核对聊天与项目两边的引文和共同词。每条对话最多补查 2 次，每批复核材料默认上限 6,000 字符。
+
+**为什么不能直接选最像的项目？**　用「花店海报」和补查的原话在 Mac 上实测，单看句向量的余弦相似度，「设计课」比「花店」更高（0.911 对 0.897）。但只有「花店」的项目资料和原话都写了「开业海报」。本例实测了检索和引文校验，模型回复与侧栏操作为模拟。
+
+## 技术架构｜从「花店海报」到置顶
+
+![技术流程图。上排从左向右，程序找候选，Codex 补查原话后重新判断，核验引文再建议归入花店。下排从右向左，按你的选择核实后归类或置顶。证据不足则保留原位，置顶超时不重发。](/../readme-media/architecture.png)
+
+两种选择都会先核对原对话，移入「花店」后再确认位置。**回「只整理」**就到这里，**回「1」**才会把这条对话加入侧栏「置顶」。
+
+**[↓ 下载 codex-chat-organizer.zip · 119.5 KB](https://github.com/CC-NativeLab/codex-chat-organizer/blob/main/codex-chat-organizer.zip?raw=true)**
 
 收纳师不合并或删除聊天，不移动电脑文件。经你同意保存的本机记录不含聊天正文，可随时清除。
 
